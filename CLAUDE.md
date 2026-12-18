@@ -98,7 +98,7 @@ dotnet build src/SimpleCertAuthority.sln -c Release
 dotnet test src/SimpleCertAuthority.sln -c Release
 ```
 
-- Single target framework `net10.0`, no multi-targeting, no `RuntimeIdentifiers`. Nothing in the
+- Single target framework `net11.0`, no multi-targeting, no `RuntimeIdentifiers`. Nothing in the
   code is Windows specific.
 - All build properties live directly in `SimpleCertAuthority.csproj`. There is **no**
   `Directory.Build.props` in this repository.
